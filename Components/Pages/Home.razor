@@ -2,6 +2,7 @@
 
 <PageTitle>SysAugmen.digital — Blazor Web Development</PageTitle>
 
+        <div class="starfield" aria-hidden="true"><span class="shooting-star s1"></span><span class="shooting-star s2"></span><span class="shooting-star s3"></span><span class="shooting-star s4"></span><span class="shooting-star s5"></span><span class="shooting-star s6"></span><span class="shooting-star s7"></span><span class="shooting-star s8"></span></div>
 <div class="landing page-home" id="top">
     <SiteHeader />
 
@@ -33,6 +34,10 @@
             <figure class="hero-visual" id="hero-visual">
                 <img src="/images/sysaugmen-plaque.png" alt="SysAugmen" width="2007" height="598" fetchpriority="high" />
             </figure>
+            <div class="dx-stack" role="img" aria-label="Digital Experience">
+                <div class="dx-word dx-digital" aria-hidden="true"><span style="--i:0">D</span><span style="--i:1">I</span><span style="--i:2">G</span><span style="--i:3">I</span><span style="--i:4">T</span><span style="--i:5">A</span><span style="--i:6">L</span></div>
+                <div class="dx-word dx-experience" aria-hidden="true"><span style="--i:0">E</span><span style="--i:1">X</span><span style="--i:2">P</span><span style="--i:3">E</span><span style="--i:4">R</span><span style="--i:5">I</span><span style="--i:6">E</span><span style="--i:7">N</span><span style="--i:8">C</span><span style="--i:9">E</span></div>
+            </div>
         </section>
 
         <section class="content-section reveal slide-up products-section" id="services" aria-labelledby="services-title">
@@ -72,6 +77,45 @@
                     <h3>.NET modernization</h3>
                     <p>Older .NET and web projects brought forward to .NET 11, Blazor, and serverless hosting on Azure or AWS.</p>
                 </article>
+
+                <div class="flame-stage reveal" aria-hidden="true">
+                    <svg class="flame-svg" viewBox="0 0 900 300" preserveAspectRatio="xMidYMid meet">
+                        <defs>
+                            <linearGradient id="flameGrad" x1="0" y1="0" x2="1" y2="0">
+                                <stop offset="0" stop-color="#ff2bd6"/>
+                                <stop offset=".45" stop-color="#7b5cff"/>
+                                <stop offset=".75" stop-color="#008cff"/>
+                                <stop offset="1" stop-color="#00dcff"/>
+                            </linearGradient>
+                            <radialGradient id="fireCore" cx=".5" cy=".5" r=".5">
+                                <stop offset="0" stop-color="#ffffff"/>
+                                <stop offset=".35" stop-color="#00dcff"/>
+                                <stop offset=".7" stop-color="#7b5cff"/>
+                                <stop offset="1" stop-color="#ff2bd6" stop-opacity="0"/>
+                            </radialGradient>
+                            <filter id="flameBlur" x="-40%" y="-40%" width="180%" height="180%">
+                                <feGaussianBlur stdDeviation="7"/>
+                            </filter>
+                        </defs>
+                        <g class="ember-bed">
+                            <ellipse cx="450" cy="252" rx="400" ry="13" fill="url(#flameGrad)" opacity=".30" filter="url(#flameBlur)"/>
+                            <ellipse class="ember-line" cx="450" cy="252" rx="390" ry="4.5" fill="url(#flameGrad)"/>
+                        </g>
+                        <g class="fireball">
+                            <path class="flame-tail" d="M70 150 C -30 96, -190 108, -330 150 C -190 192, -30 204, 70 150 Z" fill="url(#flameGrad)" opacity=".55" filter="url(#flameBlur)"/>
+                            <path class="flame-tail inner" d="M74 150 C 0 118, -120 126, -220 150 C -120 174, 0 182, 74 150 Z" fill="url(#flameGrad)" opacity=".8"/>
+                            <circle cx="78" cy="150" r="62" fill="url(#fireCore)"/>
+                            <circle class="fire-heart" cx="84" cy="150" r="26" fill="#fff"/>
+                        </g>
+                        <g class="sparks" fill="#00dcff">
+                            <circle cx="120" cy="238" r="3.5"/><circle cx="300" cy="244" r="2.6"/>
+                            <circle cx="470" cy="236" r="3.2"/><circle cx="640" cy="243" r="2.4"/>
+                            <circle cx="790" cy="238" r="3.4"/>
+                        </g>
+                    </svg>
+                    <p class="flame-caption">Blazor: one language, front to back — <span>it burns clean.</span></p>
+                    <p class="dx-definition"><span class="dx-mark">DX</span> = Digital Experience, engineered end to end.</p>
+                </div>
             </div>
         </section>
 
@@ -119,14 +163,14 @@
                 <p>Tell us what you want to build. Small business site, dashboard, or a full web app — the first conversation is free and in plain English.</p>
             </div>
             <div class="tutoring-detail reveal" style="--reveal-delay:.12s">
-                <h3>SysAugmen</h3>
+                <h3>SysAugmen <span class="dx-mark">DX</span></h3>
                 <p class="tutoring-lead">Blazor web development by Curtis Putman.</p>
                 <ul>
                     <li>Blazor websites, web apps, and agent chatbot features for small businesses and startups</li>
                     <li>Starting-free, hard-capped hosting — no surprise bills</li>
                     <li>Tech tutoring for people rebuilding their lives — ask us about it</li>
                 </ul>
-                <p>
+                <p class="contact-links">
                     <a class="text-link" href="mailto:curtputman@sysaugmen.digital">curtputman@sysaugmen.digital</a><br />
                     <a class="text-link" href="tel:+16592380071">(659) 238-0071</a>
                 </p>

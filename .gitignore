@@ -34,7 +34,7 @@ Properties/launchSettings.json
 .agents/
 docs/
 wwwroot/mockup/
-images/
+/images/
 
 # OS
 .DS_Store
