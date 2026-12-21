@@ -1,0 +1,41 @@
+# Build output
+bin/
+obj/
+out/
+publish/
+
+# IDE / user files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Settings & secrets — NEVER commit (repo is public)
+appsettings.json
+appsettings.*.json
+**/appsettings.json
+**/appsettings.*.json
+.env
+.env.*
+!.env.example
+secrets.json
+**/secrets.json
+*.pfx
+*.pem
+*.key
+*.snk
+local.settings.json
+Properties/launchSettings.json
+
+# Local agent / notes folders
+.agents/
+docs/
+wwwroot/mockup/
+images/
+
+# OS
+.DS_Store
+Thumbs.db
